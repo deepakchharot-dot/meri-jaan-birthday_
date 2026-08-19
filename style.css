@@ -1,0 +1,81 @@
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#12070d;color:#f8eef2;font-family:Poppins,Arial,sans-serif;overflow-x:hidden}body:before{content:"";position:fixed;inset:0;pointer-events:none;background:radial-gradient(circle at 15% 20%,rgba(180,30,75,.18),transparent 30%),radial-gradient(circle at 85% 70%,rgba(255,110,150,.12),transparent 30%);z-index:-1}.hero{min-height:100svh;position:relative;display:flex;flex-direction:column;align-items:center;background:linear-gradient(180deg,rgba(20,6,13,.18),#12070d 94%)}.nav{position:absolute;top:0;left:0;right:0;padding:20px clamp(18px,5vw,70px);display:flex;justify-content:space-between;align-items:center;z-index:5}.logo{font-family:"Cormorant Garamond",serif;font-size:27px;font-weight:700;letter-spacing:2px}.music-btn{border:1px solid rgba(255,255,255,.2);background:rgba(255,255,255,.08);backdrop-filter:blur(12px);color:#fff;border-radius:999px;padding:11px 17px;cursor:pointer;font:500 13px Poppins;transition:.25s}.music-btn:hover{transform:translateY(-2px);background:rgba(255,255,255,.14)}.hero-content{text-align:center;width:min(100%,900px);padding:100px 20px 45px;display:flex;flex-direction:column;align-items:center}.eyebrow,.section-tag{letter-spacing:3px;text-transform:uppercase;font-size:11px;color:#f3a7bb;font-weight:600}.hero h1{font:700 clamp(52px,10vw,105px)/.88 "Cormorant Garamond",serif;margin:20px 0 10px}.hero h1 span,h2 span{color:#ff9bb5}.hero-sub{font:300 18px Poppins;color:#d9bec8;margin:10px 0 25px}.hero-photo-wrap{width:min(74vw,430px);aspect-ratio:3/4;position:relative;margin:15px auto 25px}.hero-photo-wrap img{width:100%;height:100%;object-fit:cover;border-radius:230px 230px 18px 18px;border:6px solid rgba(255,255,255,.12);box-shadow:0 25px 80px rgba(0,0,0,.5);position:relative;z-index:1}.photo-glow{position:absolute;inset:8% -8%;background:#e94b77;filter:blur(70px);opacity:.22}.scroll-btn{color:#fff;text-decoration:none;border:1px solid rgba(255,255,255,.2);padding:11px 20px;border-radius:999px;font-size:13px}.section{width:min(1120px,92%);margin:auto;padding:110px 0}.story{text-align:center}.section h2{font:700 clamp(42px,7vw,70px)/.95 "Cormorant Garamond",serif;margin:14px 0}.lead{max-width:720px;margin:0 auto 40px;color:#cdb8c0;line-height:1.9}.date-card{display:flex;align-items:center;text-align:left;gap:28px;max-width:720px;margin:auto;padding:30px;border:1px solid rgba(255,255,255,.1);background:rgba(255,255,255,.045);border-radius:22px;box-shadow:0 20px 60px rgba(0,0,0,.2)}.big-date{min-width:100px;text-align:center;font:700 65px/.7 "Cormorant Garamond";color:#ff9bb5}.big-date small{font:600 13px Poppins;letter-spacing:4px}.date-card h3{font:600 25px "Cormorant Garamond";margin:0 0 8px}.date-card p{color:#cdb8c0;line-height:1.8;margin:0}.memories{text-align:center}.gallery{margin-top:45px;display:grid;grid-template-columns:repeat(12,1fr);grid-auto-flow:dense;gap:15px}.memory{margin:0;position:relative;overflow:hidden;border-radius:18px;background:#1d0e15;grid-column:span 4;min-height:330px}.memory.wide{grid-column:span 8}.memory.tall{grid-row:span 2}.memory img{width:100%;height:100%;min-height:330px;object-fit:cover;display:block;transition:transform .6s;cursor:zoom-in}.memory:hover img{transform:scale(1.045)}.memory:after{content:"";position:absolute;inset:40% 0 0;background:linear-gradient(transparent,rgba(0,0,0,.8));pointer-events:none}.memory figcaption{position:absolute;z-index:2;bottom:14px;left:16px;right:16px;text-align:left;font-size:12px;color:#fff}.letter{padding-top:70px}.letter-paper{background:#fbf3f0;color:#341b24;padding:clamp(28px,6vw,75px);border-radius:25px;box-shadow:0 30px 100px rgba(0,0,0,.35);position:relative}.letter-paper:before{content:"";position:absolute;inset:12px;border:1px solid #e4c5ce;border-radius:17px;pointer-events:none}.letter-paper .section-tag{color:#a0445f}.letter-paper h2{color:#6d203b}.letter-paper h3{font:700 27px "Cormorant Garamond";color:#7b2945}.letter-paper p{font:400 15px/1.95 Poppins;color:#5c424a;position:relative}.letter-paper strong{color:#6d203b}.letter-paper hr{border:0;border-top:1px solid #e7ccd3;margin:38px 0}.final-letter{margin-top:45px;padding-top:35px;border-top:2px solid #e3bdc8}.final-letter h2{font-size:42px}.signature{font-family:"Cormorant Garamond";font-size:27px!important;color:#7b2945!important}.countdown{text-align:center}.timer{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;max-width:760px;margin:40px auto 20px}.timer div{padding:25px 10px;border:1px solid rgba(255,255,255,.1);border-radius:18px;background:rgba(255,255,255,.045)}.timer b{display:block;font:700 clamp(32px,6vw,55px) "Cormorant Garamond";color:#ff9bb5}.timer span{font-size:10px;text-transform:uppercase;letter-spacing:2px;color:#cdb8c0}.countdown p{color:#cdb8c0}.final{min-height:80svh;display:grid;place-items:center;text-align:center;padding:80px 20px;background:radial-gradient(circle at center,rgba(170,35,75,.28),transparent 48%)}.final h2{font:700 clamp(55px,10vw,100px)/.82 "Cormorant Garamond";margin:20px 0}.final p{color:#d8c0c8}.rose{font-size:55px;margin:25px}.from{font-family:"Cormorant Garamond";font-size:25px}.lightbox{position:fixed;inset:0;background:rgba(0,0,0,.92);display:none;place-items:center;z-index:50;padding:30px}.lightbox.open{display:grid}.lightbox img{max-width:95vw;max-height:90vh;object-fit:contain;border-radius:10px}.lightbox button{position:absolute;right:20px;top:15px;border:0;background:transparent;color:#fff;font-size:45px;cursor:pointer}.hearts{position:fixed;inset:0;pointer-events:none;z-index:2;overflow:hidden}.heart{position:absolute;bottom:-40px;animation:float linear forwards;opacity:.65}@keyframes float{to{transform:translateY(-110vh) rotate(25deg);opacity:0}}@media(max-width:700px){.nav{padding:15px}.music-btn span{display:none}.hero-content{padding-top:95px}.hero h1{font-size:55px}.hero-photo-wrap{width:min(88vw,380px)}.section{padding:75px 0}.date-card{padding:22px;gap:18px}.big-date{min-width:70px;font-size:50px}.gallery{grid-template-columns:1fr 1fr;gap:9px}.memory,.memory.wide,.memory.tall{grid-column:span 1;grid-row:span 1;min-height:250px}.memory:nth-child(3n){grid-column:span 2}.memory img{min-height:250px}.letter-paper{padding:28px 22px}.letter-paper:before{inset:7px}.letter-paper p{font-size:14px;line-height:1.85}.timer{gap:7px}.timer div{padding:18px 4px}.timer span{font-size:8px;letter-spacing:1px}.final h2{font-size:58px}}
+
+/* Countdown lock screen */
+.countdown-gate {
+  position: fixed;
+  inset: 0;
+  z-index: 99999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at 50% 30%, rgba(130, 20, 70, .28), transparent 42%),
+    linear-gradient(135deg, #16040d, #2b0718 55%, #10030a);
+  color: #fff;
+  text-align: center;
+  padding: 24px;
+  box-sizing: border-box;
+}
+.countdown-card {
+  width: min(900px, 100%);
+  padding: 42px 24px;
+}
+.countdown-heart {
+  font-size: 42px;
+  color: #ff5b9a;
+  margin-bottom: 8px;
+  animation: countdownPulse 1.5s ease-in-out infinite;
+}
+.countdown-card h1 {
+  margin: 0 0 12px;
+  font-size: clamp(32px, 6vw, 64px);
+  line-height: 1.05;
+}
+.countdown-subtitle {
+  margin: 0 0 28px;
+  font-size: clamp(16px, 2.5vw, 23px);
+  opacity: .9;
+}
+.countdown-timer {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(70px, 1fr));
+  gap: 12px;
+  max-width: 720px;
+  margin: 0 auto;
+}
+.countdown-timer > div {
+  background: rgba(255,255,255,.08);
+  border: 1px solid rgba(255,255,255,.14);
+  border-radius: 18px;
+  padding: 20px 10px 16px;
+  backdrop-filter: blur(8px);
+}
+.countdown-timer span {
+  display: block;
+  font-size: clamp(30px, 6vw, 58px);
+  font-weight: 700;
+  line-height: 1;
+}
+.countdown-timer small {
+  display: block;
+  margin-top: 9px;
+  font-size: 12px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  opacity: .7;
+}
+.countdown-note {
+  margin-top: 28px;
+  font-size: 14px;
+  opacity: .65;
+}
+@keyframes countdownPulse {
+  0%, 100% { transform: scale(1); opacity: .8; }
+  50% { transform: scale(1.12); opacity: 1; }
+}
+@media (max-width: 560px) {
+  .countdown-timer { gap: 7px; }
+  .countdown-timer > div { padding: 15px 6px 12px; border-radius: 13px; }
+  .countdown-timer small { font-size: 9px; }
+}
